@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "timi-growth/lead.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "lead_id": {
+      "type": "string",
+      "pattern": "^(x|instagram|tiktok|youtube|blog)-[a-z0-9._-]+$"
+    },
+    "platform": {
+      "enum": [
+        "x",
+        "instagram",
+        "tiktok",
+        "youtube",
+        "blog"
+      ]
+    },
+    "handle": {
+      "type": "string",
+      "minLength": 1
+    },
+    "profile_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "audience_tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "followers": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "score_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "apps": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "minItems": 1
+    },
+    "status": {
+      "enum": [
+        "new",
+        "queued",
+        "sent",
+        "replied",
+        "no_reply",
+        "negotiating",
+        "agreed",
+        "awaiting_post",
+        "posted",
+        "measured",
+        "closed",
+        "declined"
+      ]
+    },
+    "status_updated_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "last_contacted_at": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "next_check": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "commitment": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "platform": {
+              "enum": [
+                "x",
+                "instagram",
+                "tiktok",
+                "youtube",
+                "blog"
+              ]
+            },
+            "kind": {
+              "type": "string"
+            },
+            "due_date": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "benefit_id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$"
+            },
+            "app_id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$"
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "attribution": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "ct_param": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "offer_code": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "disclosure_required": {
+      "type": "boolean"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "lead_id",
+    "platform",
+    "handle",
+    "profile_url",
+    "country",
+    "audience_tags",
+    "score",
+    "apps",
+    "status",
+    "status_updated_at",
+    "disclosure_required"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "apps": [
+    {
+      "app_id": "sampleapp",
+      "name": "SampleApp",
+      "asc_id": "1000000001",
+      "bundle_id": "example-studio.SampleApp",
+      "status": "live",
+      "countries": [
+        "JP"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "audiences": [
+        "students-jp"
+      ],
+      "seed_keywords": [
+        "redsheet",
+        "studysheet"
+      ],
+      "launch_date": "2026-12-02",
+      "kill_criteria": "ngày 21: top 10 redsheet JP và >=3 Pro/ngày"
+    },
+    {
+      "app_id": "democam",
+      "name": "DemoCam",
+      "asc_id": "1000000001",
+      "bundle_id": "example-studio.DemoCam",
+      "status": "live",
+      "countries": [
+        "KR"
+      ],
+      "languages": [
+        "ko"
+      ],
+      "audiences": [
+        "kr"
+      ],
+      "seed_keywords": [
+        "silentcam"
+      ],
+      "launch_date": "2026-12-02",
+      "kill_criteria": "ngày 21: top 50 silentcam KR"
+    },
+    {
+      "app_id": "demotimer",
+      "name": "DemoTimer",
+      "asc_id": "1000000001",
+      "bundle_id": "example-studio.DemoTimer",
+      "status": "live",
+      "countries": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "audiences": [
+        "parents"
+      ],
+      "seed_keywords": [
+        "kids timer"
+      ],
+      "launch_date": "2026-12-02",
+      "kill_criteria": "xem sau"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-05T10:00:00Z",
+  "asc": {
+    "impressions": 5,
+    "page_views": 1,
+    "first_time_downloads": 1,
+    "window_days": 30,
+    "data_through": "2026-12-03"
+  },
+  "ranks": [
+    {
+      "country": "US",
+      "keyword": "app time limit",
+      "rank": null,
+      "top_ratings": [
+        92608,
+        300042,
+        41928
+      ]
+    },
+    {
+      "country": "US",
+      "keyword": "kids screen time",
+      "rank": null,
+      "top_ratings": [
+        92608,
+        300042,
+        41928
+      ]
+    },
+    {
+      "country": "US",
+      "keyword": "kids timer",
+      "rank": null,
+      "top_ratings": [
+        92608,
+        300042,
+        41928
+      ]
+    },
+    {
+      "country": "US",
+      "keyword": "screen time limiter",
+      "rank": null,
+      "top_ratings": [
+        92608,
+        300042,
+        41928
+      ]
+    }
+  ],
+  "rating": {
+    "count": 0,
+    "average": null
+  }
+}

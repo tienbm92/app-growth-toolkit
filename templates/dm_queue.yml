@@ -1,0 +1,12 @@
+schema_version: 1
+date: 2026-12-06
+daily_dm_limit: 20
+items:
+  - rank: 1
+    lead_id: x-studyaccount01
+    app_id: sampleapp
+    profile_url: https://x.com/studyaccount01
+    handle: studyaccount01
+    draft_text: "Bản nháp DM (owner duyệt và gửi)"
+    benefit_id: sampleapp-pro-code
+    expected_value: 3.5

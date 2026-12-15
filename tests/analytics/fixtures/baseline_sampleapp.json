@@ -1,0 +1,66 @@
+{
+  "captured_at": "2026-12-05T10:00:00Z",
+  "asc": {
+    "impressions": 21,
+    "page_views": 2,
+    "first_time_downloads": 1,
+    "window_days": 30,
+    "data_through": "2026-12-03"
+  },
+  "ranks": [
+    {
+      "country": "JP",
+      "keyword": "redsheet",
+      "rank": null,
+      "top_ratings": [
+        611,
+        3695,
+        7618
+      ]
+    },
+    {
+      "country": "JP",
+      "keyword": "studysheet",
+      "rank": null,
+      "top_ratings": [
+        611,
+        3695,
+        7618
+      ]
+    },
+    {
+      "country": "JP",
+      "keyword": "暗記アプリ",
+      "rank": null,
+      "top_ratings": [
+        611,
+        3695,
+        7618
+      ]
+    },
+    {
+      "country": "JP",
+      "keyword": "redsheet アプリ",
+      "rank": null,
+      "top_ratings": [
+        611,
+        3695,
+        7618
+      ]
+    },
+    {
+      "country": "JP",
+      "keyword": "暗記マーカー",
+      "rank": null,
+      "top_ratings": [
+        611,
+        3695,
+        7618
+      ]
+    }
+  ],
+  "rating": {
+    "count": 0,
+    "average": null
+  }
+}

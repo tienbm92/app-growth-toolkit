@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "timi-growth/benefits.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "benefits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "benefit_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "kind": {
+            "enum": [
+              "offer_code",
+              "feature_slot",
+              "shoutout"
+            ]
+          },
+          "app_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "quarterly_capacity": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "used_this_quarter": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "quarter": {
+            "type": "string",
+            "pattern": "^\\d{4}-Q[1-4]$"
+          }
+        },
+        "required": [
+          "benefit_id",
+          "kind",
+          "app_id",
+          "description",
+          "quarterly_capacity",
+          "used_this_quarter",
+          "quarter"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "benefits"
+  ],
+  "additionalProperties": false
+}

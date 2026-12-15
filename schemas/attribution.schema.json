@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "timi-growth/attribution.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "lead_id": {
+            "type": "string",
+            "pattern": "^(x|instagram|tiktok|youtube|blog)-[a-z0-9._-]+$"
+          },
+          "app_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "ct_param": {
+            "type": "string",
+            "pattern": "^ld-[a-z0-9._-]+-[a-z0-9-]+$"
+          },
+          "offer_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "product_page_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "created_at": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+          }
+        },
+        "required": [
+          "lead_id",
+          "app_id",
+          "ct_param",
+          "created_at"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "links"
+  ],
+  "additionalProperties": false
+}

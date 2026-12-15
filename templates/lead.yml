@@ -1,0 +1,19 @@
+schema_version: 1
+lead_id: x-studyaccount01
+platform: x
+handle: studyaccount01
+profile_url: https://x.com/studyaccount01
+country: JP
+audience_tags: [study-accounts]
+followers: 4200
+score: 72
+score_reasons: ["post gần đây về redsheet", "followers 1k-10k"]
+apps: [sampleapp]
+status: new
+status_updated_at: "2026-12-05T10:00:00Z"
+last_contacted_at: null
+next_check: null
+commitment: null
+attribution: null
+disclosure_required: true
+notes: ""

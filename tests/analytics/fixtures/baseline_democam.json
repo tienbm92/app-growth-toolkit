@@ -1,0 +1,50 @@
+{
+  "captured_at": "2026-12-05T10:00:00Z",
+  "asc": {
+    "impressions": 110,
+    "page_views": 7,
+    "first_time_downloads": 1,
+    "window_days": 30,
+    "data_through": "2026-12-03"
+  },
+  "ranks": [
+    {
+      "country": "KR",
+      "keyword": "silentcam",
+      "rank": 151,
+      "top_ratings": [
+        21560,
+        1331,
+        6342
+      ]
+    },
+    {
+      "country": "KR",
+      "keyword": "빈티지카메라",
+      "rank": null,
+      "top_ratings": [
+        15989
+      ]
+    },
+    {
+      "country": "KR",
+      "keyword": "필름카메라",
+      "rank": null,
+      "top_ratings": [
+        15989
+      ]
+    },
+    {
+      "country": "KR",
+      "keyword": "무음 카메라",
+      "rank": null,
+      "top_ratings": [
+        15989
+      ]
+    }
+  ],
+  "rating": {
+    "count": 0,
+    "average": null
+  }
+}

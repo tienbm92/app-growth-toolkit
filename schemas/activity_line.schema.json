@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "timi-growth/activity_line.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "ts": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "kind": {
+      "enum": [
+        "post",
+        "story",
+        "reply",
+        "repost",
+        "comment",
+        "mention"
+      ]
+    },
+    "platform": {
+      "enum": [
+        "x",
+        "instagram",
+        "tiktok",
+        "youtube",
+        "blog"
+      ]
+    },
+    "url": {
+      "type": "string"
+    },
+    "detected_by": {
+      "enum": [
+        "lead_link",
+        "chrome_read",
+        "search"
+      ]
+    },
+    "disclosure_ok": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "evidence_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "metrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "captured_at": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+          },
+          "window": {
+            "enum": [
+              "24h",
+              "3d",
+              "7d"
+            ]
+          },
+          "views": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "likes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "comments": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "shares": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "source": {
+            "enum": [
+              "lead_screenshot",
+              "chrome_read"
+            ]
+          }
+        },
+        "required": [
+          "captured_at",
+          "window",
+          "source"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "ts",
+    "kind",
+    "platform",
+    "url",
+    "detected_by"
+  ],
+  "additionalProperties": false
+}

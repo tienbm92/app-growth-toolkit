@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "timi-growth/queue.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "daily_dm_limit": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rank": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "lead_id": {
+            "type": "string",
+            "pattern": "^(x|instagram|tiktok|youtube|blog)-[a-z0-9._-]+$"
+          },
+          "app_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "profile_url": {
+            "type": "string"
+          },
+          "handle": {
+            "type": "string"
+          },
+          "draft_text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "benefit_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "expected_value": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "rank",
+          "lead_id",
+          "app_id",
+          "profile_url",
+          "handle",
+          "draft_text",
+          "expected_value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "items"
+  ],
+  "additionalProperties": false
+}
